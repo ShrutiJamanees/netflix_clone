@@ -1,0 +1,275 @@
+*{
+   
+    margin: 0px;
+    padding: 0px;
+}
+#ii{
+     background-color: black; 
+}
+nav{
+    border: 2px solid black;
+    height: 100px;
+    background-color: black; 
+    display: flex;
+    justify-content: space-between;
+    
+}
+#se{
+    height: 35px ;
+     width: 100px;
+     color: white;
+     background-color: black;
+     border-bottom: 10PX;
+}
+.c1{
+    border: 2px solid black;
+    height: 100px;
+    width: 18%; 
+}
+#img2{
+    height: 98px;
+    width: 100%; 
+    opacity: 0.4;
+  
+}
+.c2{
+    border: 2px solid black;
+    height: 100px; 
+    width: 25%;
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;
+}
+button{
+    background-color: white;
+    height: 35px;
+    width: 70px;
+    border-radius: 10px;
+}
+
+.chh1{
+    border: 0px solid red;
+    height: 550px;
+    width: 1400px;
+    position: relative;
+    left: 60px;
+    background-image: url("https://wallpapers.com/images/hd/netflix-background-gs7hjuwvv2g0e9fj.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 550px;
+   
+}
+.cll1{
+    border: 0px solid red;
+    height: 300px;
+    width: 47%;
+    position: relative;
+    left: 10px;
+    top: 80px;
+    font-size:xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.cll2{
+    border: 0px solid red;
+    height: 50px;
+    width: 30%;
+    position: relative;
+    left: 1px;
+    top: 20px;
+    font-size: x-small;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.cll3{
+    border: 0px solid red;
+    height: 50px;
+    width: 40%;
+    position: relative;
+    left: 27px;
+    top: 20px;
+    color: white;
+    font-size:x-small;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.cll4{
+    border: 0px solid red;
+    height: 80px;
+    width: 40%;
+    position: relative;
+    left: 40px;
+    top: 30px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+input{
+    height: 50px;
+    width: 380px;
+    background-color: rgb(203, 195, 195);
+    border-radius: 25px;
+    position: relative;
+    right: 20px;
+    border: none;
+  
+}
+button{
+    height: 60px;
+    width: 130px;
+   border-radius: 25%;
+    background-color: red;
+    position: relative;
+    right: 30px;
+    color: white;
+    border: none;
+}
+.F{
+    border: 2px solid black;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.f:hover{
+    border: 2px solid black;
+    height: 290px;
+    width: 12%;
+    border-radius: 20%;
+    position: relative;
+    bottom: 20px;
+}
+#img1{
+    height: 290px;
+    width: 100%;
+    border-radius: 20%;
+}
+#tr1{
+    border: 0px solid red;
+    height: 30px;
+    width: 80%;
+    color: white;
+    position: relative;
+    left: 50px;
+}
+#tr2{
+    border: 0px solid red;
+    height: 30px;
+    width: 80%;
+    color: white;
+    position: relative;
+    left: 50px;
+}
+.re{
+    border: 0px solid red;
+    height: 300px;
+    width: 100%; 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ree{
+    border: 0px solid red;
+    height: 150px;
+    width: 20%; 
+    border-radius: 25px;
+    color: white;
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    bottom: 40px;
+    background-color: rgb(63, 62, 62);
+    text-align: center;
+}
+#tr3{
+    border: 0px solid red;
+    height: 30px;
+    width: 80%;
+    color: white;
+    position: relative;
+    left: 50px;
+    bottom: 80px;
+}
+#qu{
+    border: 0px solid red;
+    height: 600px;
+    width: 100%; 
+    position: relative;
+    bottom: 50px;
+}
+.ques{
+    border: 0px solid red;
+    height: 80px;
+    width: 80%;
+    position: relative;
+    left: 150px;
+    border-radius: 25px;
+    color: white;
+    text-align: left;
+    font-size: x-large;
+    background-color: rgb(63, 62, 62);
+}
+.n{
+    width: 100%;
+ position: relative;
+ left: 10px;
+ top: 20px;
+}
+.i1{
+    position: relative;
+    left:95%;  
+    
+}
+#n1{
+    border: 0px solid red;
+    height: 150px;
+    position: relative;
+    bottom: 50px;
+  
+    justify-content: space-evenly;
+   
+}
+.nn1{
+    border: 0px solid red;
+    height: 40px;
+    width: 50%;
+    color: white;
+    position: relative;
+    left: 400px;
+}
+.nn2{
+    border: 0px solid red;
+    height: 100px;
+    width: 50%;
+    position: relative;
+    left: 400px;
+    display: flex;
+}
+.s{
+    position: relative;
+    left: 20px;
+   top: 20px;
+
+}
+.s1{
+    position: relative;
+    left: 50px;
+   top: 15px;
+
+}
+.tb{
+    border: 1px solid red;
+    height: 100px;
+    color: white;
+}
+
+
+
